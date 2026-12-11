@@ -64,6 +64,8 @@ VAR
     fbGripMotor : FB_MotorControl;
 	
 	nSelectedMotor : INT := 0;
+	
+	fbAutomaticControl : FB_AutomaticControl;
 END_VAR
 ]]></Declaration>
     <Implementation>
