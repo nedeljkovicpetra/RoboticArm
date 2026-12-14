@@ -84,6 +84,11 @@ VAR
     bHomeGripForward : BOOL := FALSE;
 	
 	bAutoHardwareReady : BOOL := FALSE;
+	
+	fbRotatePosition : FB_PositionTracker;
+	fbExtendPosition : FB_PositionTracker;
+	fbLiftPosition : FB_PositionTracker;
+	fbGripPosition : FB_PositionTracker;
 END_VAR]]></Declaration>
     <Implementation>
       <NWL>
