@@ -87,9 +87,9 @@ VAR
     nTargetLift : DINT;
     nTargetGrip : DINT;
 
-	aRotateRecipe : ARRAY[1..7] OF DINT := [0, 0, 61, 118, 25, 0, 0];
-	aExtendRecipe : ARRAY[1..7] OF DINT := [0, 0, 38, 38, 88, 0, 0];
-	aLiftRecipe   : ARRAY[1..7] OF DINT := [0, 110, 110, 34, 0, 35, 0];
+	aRotateRecipe : ARRAY[1..7] OF DINT := [0, 0, 0, 61, 118, 25, 25];
+	aExtendRecipe : ARRAY[1..7] OF DINT := [0, 0, 0, 38, 38, 88, 88];
+	aLiftRecipe   : ARRAY[1..7] OF DINT := [0, 110, 110, 110, 34, 0, 0];
 	aGripRecipe   : ARRAY[1..7] OF DINT := [0, 0, 16, 16, 16, 16, 0];
 	
     nNextStep : INT;
@@ -109,7 +109,7 @@ VAR
 	bStepReady : BOOL := FALSE;
 	
 	nPickLocation : INT := 3;
-	nPlaceLocation : INT := 6;
+	nPlaceLocation : INT := 7;
 	bAtPickLocation : BOOL;
 	bAtPlaceLocation : BOOL;
 	nProductCounter : DINT := 0;
