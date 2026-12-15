@@ -87,9 +87,9 @@ VAR
     nTargetLift : DINT;
     nTargetGrip : DINT;
 
-	aRotateRecipe : ARRAY[1..7] OF DINT := [0, 0, 0, 61, 118, 25, 25];
-	aExtendRecipe : ARRAY[1..7] OF DINT := [0, 0, 0, 38, 38, 88, 88];
-	aLiftRecipe   : ARRAY[1..7] OF DINT := [0, 110, 110, 110, 34, 0, 0];
+	aRotateRecipe : ARRAY[1..7] OF DINT := [0, 0, 0, 60, 110, 20, 20];
+	aExtendRecipe : ARRAY[1..7] OF DINT := [0, 0, 0, 35, 35, 80, 80];
+	aLiftRecipe   : ARRAY[1..7] OF DINT := [0, 105, 105, 105, 30, 0, 0];
 	aGripRecipe   : ARRAY[1..7] OF DINT := [0, 0, 0, 0, 0, 0, 0];
 	
     nNextStep : INT;
