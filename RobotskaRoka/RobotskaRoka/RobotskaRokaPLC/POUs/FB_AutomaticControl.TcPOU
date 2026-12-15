@@ -87,10 +87,10 @@ VAR
     nTargetLift : DINT;
     nTargetGrip : DINT;
 
-	aRotateRecipe : ARRAY[1..7] OF DINT;
-	aExtendRecipe : ARRAY[1..7] OF DINT;
-	aLiftRecipe : ARRAY[1..7] OF DINT;
-	aGripRecipe : ARRAY[1..7] OF DINT;
+	aRotateRecipe : ARRAY[1..7] OF DINT := [0, 0, 61, 118, 25, 0, 0];
+	aExtendRecipe : ARRAY[1..7] OF DINT := [0, 0, 38, 38, 88, 0, 0];
+	aLiftRecipe   : ARRAY[1..7] OF DINT := [0, 110, 110, 34, 0, 35, 0];
+	aGripRecipe   : ARRAY[1..7] OF DINT := [0, 0, 0, 0, 0, 0, 0];
 	
     nNextStep : INT;
     fbMovementTimeout : TON;
