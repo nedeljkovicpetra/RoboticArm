@@ -598,9 +598,13 @@
 		<OwnerA Name="TIPC^RobotskaRokaPLC^RobotskaRokaPLC Instance">
 			<OwnerB Name="TIID^Device 1 (EtherCAT)^Term 1 (EK1200)^Term 2 (EL1859)">
 				<Link VarA="PlcTask Inputs^MAIN.bExtendLimit" VarB="Channel 3^Input"/>
+				<Link VarA="PlcTask Inputs^MAIN.bExtendPulse" VarB="Channel 4^Input"/>
 				<Link VarA="PlcTask Inputs^MAIN.bGripLimit" VarB="Channel 7^Input"/>
+				<Link VarA="PlcTask Inputs^MAIN.bGripPulse" VarB="Channel 8^Input"/>
 				<Link VarA="PlcTask Inputs^MAIN.bLiftLimit" VarB="Channel 5^Input"/>
+				<Link VarA="PlcTask Inputs^MAIN.bLiftPulse" VarB="Channel 6^Input"/>
 				<Link VarA="PlcTask Inputs^MAIN.bRotateLimit" VarB="Channel 1^Input"/>
+				<Link VarA="PlcTask Inputs^MAIN.bRotatePulse" VarB="Channel 2^Input"/>
 				<Link VarA="PlcTask Outputs^MAIN.bExtendDirection" VarB="Channel 11^Output"/>
 				<Link VarA="PlcTask Outputs^MAIN.bExtendRun" VarB="Channel 12^Output"/>
 				<Link VarA="PlcTask Outputs^MAIN.bGripDirection" VarB="Channel 15^Output"/>
