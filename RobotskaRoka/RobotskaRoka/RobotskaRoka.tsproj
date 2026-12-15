@@ -1,5 +1,5 @@
 <?xml version="1.0"?>
-<TcSmProject xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.beckhoff.com/schemas/2012/07/TcSmProject" TcSmVersion="1.0" TcVersion="3.1.4024.47">
+<TcSmProject xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.beckhoff.com/schemas/2012/07/TcSmProject" TcSmVersion="1.0" TcVersion="3.1.4026.27">
 	<DataTypes>
 		<DataType>
 			<Name GUID="{18071995-0000-0000-0000-00200000000C}" IecBaseType="true" AutoDeleteType="true" HideSubItems="true">ARRAY [0..11] OF BIT</Name>
@@ -38,9 +38,44 @@
 		</System>
 		<Plc>
 			<Project GUID="{7A4D987D-8BA4-4978-AD75-CADD3E0496A6}" Name="RobotskaRokaPLC" PrjFilePath="RobotskaRokaPLC\RobotskaRokaPLC.plcproj" TmcFilePath="RobotskaRokaPLC\RobotskaRokaPLC.tmc" ReloadTmc="true" AmsPort="851" FileArchiveSettings="#x000e" SymbolicMapping="true">
-				<Instance Id="#x08502000" TcSmClass="TComPlcObjDef" KeepUnrestoredLinks="2" TmcPath="RobotskaRokaPLC\RobotskaRokaPLC.tmc" TmcHash="{9005931C-1AB1-C6F9-45AA-D59AA04E56DF}">
+				<Instance Id="#x08502000" TcSmClass="TComPlcObjDef" KeepUnrestoredLinks="2" TmcHash="{F2F2CEEB-A709-1524-DA78-47FBC4DBDAEC}" TmcPath="RobotskaRokaPLC\RobotskaRokaPLC.tmc">
 					<Name>RobotskaRokaPLC Instance</Name>
 					<CLSID ClassFactory="TcPlc30">{08500001-0000-0000-F000-000000000064}</CLSID>
+					<Vars VarGrpType="2" AreaNo="1">
+						<Name>PlcTask Outputs</Name>
+						<Var>
+							<Name>MAIN.bRotateRun</Name>
+							<Type>BOOL</Type>
+						</Var>
+						<Var>
+							<Name>MAIN.bRotateDirection</Name>
+							<Type>BOOL</Type>
+						</Var>
+						<Var>
+							<Name>MAIN.bExtendRun</Name>
+							<Type>BOOL</Type>
+						</Var>
+						<Var>
+							<Name>MAIN.bExtendDirection</Name>
+							<Type>BOOL</Type>
+						</Var>
+						<Var>
+							<Name>MAIN.bLiftRun</Name>
+							<Type>BOOL</Type>
+						</Var>
+						<Var>
+							<Name>MAIN.bLiftDirection</Name>
+							<Type>BOOL</Type>
+						</Var>
+						<Var>
+							<Name>MAIN.bGripRun</Name>
+							<Type>BOOL</Type>
+						</Var>
+						<Var>
+							<Name>MAIN.bGripDirection</Name>
+							<Type>BOOL</Type>
+						</Var>
+					</Vars>
 					<Vars VarGrpType="1">
 						<Name>PlcTask Inputs</Name>
 						<Var>
@@ -101,41 +136,6 @@
 						</Var>
 						<Var>
 							<Name>MAIN.bGripPulse</Name>
-							<Type>BOOL</Type>
-						</Var>
-					</Vars>
-					<Vars VarGrpType="2" AreaNo="1">
-						<Name>PlcTask Outputs</Name>
-						<Var>
-							<Name>MAIN.bRotateRun</Name>
-							<Type>BOOL</Type>
-						</Var>
-						<Var>
-							<Name>MAIN.bRotateDirection</Name>
-							<Type>BOOL</Type>
-						</Var>
-						<Var>
-							<Name>MAIN.bExtendRun</Name>
-							<Type>BOOL</Type>
-						</Var>
-						<Var>
-							<Name>MAIN.bExtendDirection</Name>
-							<Type>BOOL</Type>
-						</Var>
-						<Var>
-							<Name>MAIN.bLiftRun</Name>
-							<Type>BOOL</Type>
-						</Var>
-						<Var>
-							<Name>MAIN.bLiftDirection</Name>
-							<Type>BOOL</Type>
-						</Var>
-						<Var>
-							<Name>MAIN.bGripRun</Name>
-							<Type>BOOL</Type>
-						</Var>
-						<Var>
-							<Name>MAIN.bGripDirection</Name>
 							<Type>BOOL</Type>
 						</Var>
 					</Vars>
@@ -522,7 +522,7 @@
 							<ModuleIdent>3152756</ModuleIdent>
 							<Module Id="#x03090001" Type="DIO_2x" Class="">
 								<Name>Module 1 (DIO_2x)</Name>
-								<ImageId>407</ImageId>
+								<ImageId>549</ImageId>
 								<ModuleData>02000000741b3000000004000000000000000000000000000000000000000000</ModuleData>
 								<PdoIndex>6656</PdoIndex>
 								<PdoIndex>6672</PdoIndex>
@@ -541,7 +541,7 @@
 							<ModuleIdent>5249908</ModuleIdent>
 							<Module Id="#x03090002" Type="DIO_2x" Class="">
 								<Name>Module 3 (DIO_2x)</Name>
-								<ImageId>407</ImageId>
+								<ImageId>549</ImageId>
 								<ModuleData>02000000741b0000000004000000000000000000000000000000000000000000</ModuleData>
 								<PdoIndex>6688</PdoIndex>
 								<PdoIndex>6704</PdoIndex>
@@ -559,7 +559,7 @@
 							<ModuleIdent>1055604</ModuleIdent>
 							<Module Id="#x03090003" Type="DI_2x" Class="">
 								<Name>Module 5 (DI_2x)</Name>
-								<ImageId>407</ImageId>
+								<ImageId>549</ImageId>
 								<ModuleData>02000000741b1000000004000000000000000000000000000000000000000000</ModuleData>
 								<PdoIndex>6720</PdoIndex>
 								<PdoIndex>6736</PdoIndex>
@@ -576,7 +576,7 @@
 							<ModuleIdent>2104180</ModuleIdent>
 							<Module Id="#x03090004" Type="DI_2x" Class="">
 								<Name>Module 7 (DI_2x)</Name>
-								<ImageId>407</ImageId>
+								<ImageId>549</ImageId>
 								<ModuleData>02000000741b2000000004000000000000000000000000000000000000000000</ModuleData>
 								<PdoIndex>6752</PdoIndex>
 								<PdoIndex>6768</PdoIndex>

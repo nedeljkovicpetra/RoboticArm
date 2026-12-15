@@ -90,7 +90,7 @@ VAR
 	aRotateRecipe : ARRAY[1..7] OF DINT := [0, 0, 61, 118, 25, 0, 0];
 	aExtendRecipe : ARRAY[1..7] OF DINT := [0, 0, 38, 38, 88, 0, 0];
 	aLiftRecipe   : ARRAY[1..7] OF DINT := [0, 110, 110, 34, 0, 35, 0];
-	aGripRecipe   : ARRAY[1..7] OF DINT := [0, 16, 16, 16, 16, 16, 16];
+	aGripRecipe   : ARRAY[1..7] OF DINT := [0, 0, 16, 16, 16, 16, 0];
 	
     nNextStep : INT;
     fbMovementTimeout : TON;
